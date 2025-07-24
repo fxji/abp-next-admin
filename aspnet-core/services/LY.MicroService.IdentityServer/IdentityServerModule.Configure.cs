@@ -150,8 +150,18 @@ public partial class IdentityServerModule
 
     private void ConfigureDataSeeder()
     {
+        // The IdentityServerDataSeeder is an IHostedService that runs
+        // at application startup and is used to seed the database
+        // with the standard set of identity server scopes and clients.
+        // We want to add a custom scope to the set of scopes that
+        // are seeded into the database, so we need to configure
+        // the IdentityServerDataSeeder to include our custom scope.
+        // To do this, we need to add our custom scope to the list
+        // of scopes that are configured in the
+        // CustomIdentityResourceDataSeederOptions.
         Configure<CustomIdentityResourceDataSeederOptions>(options =>
         {
+            // Add our custom scope to the list of scopes.
             options.Resources.Add(new CustomIdentityResources.AvatarUrl());
         });
     }
