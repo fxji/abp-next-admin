@@ -71,6 +71,9 @@
     },
     {
       "DownstreamPathTemplate": "/api/abp/api-definition",
+      "AddHeadersToResponse": {
+        "_AbpWrapResult": "{_AbpWrapResult}"
+      },
       "UpstreamPathTemplate": "/api/abp/backend-admin/api-definition",
       "UpstreamHttpMethod": [
         "GET"
@@ -1820,6 +1823,9 @@
     },
     {
       "DownstreamPathTemplate": "/api/abp/api-definition",
+      "AddHeadersToResponse": {
+        "_AbpWrapResult": "{_AbpWrapResult}"
+      },
       "UpstreamPathTemplate": "/api/abp/ids-admin/api-definition",
       "UpstreamHttpMethod": [
         "GET"
@@ -2382,6 +2388,9 @@
     },
     {
       "DownstreamPathTemplate": "/api/abp/api-definition",
+      "AddHeadersToResponse": {
+        "_AbpWrapResult": "{_AbpWrapResult}"
+      },
       "UpstreamPathTemplate": "/api/abp/localization/api-definition",
       "UpstreamHttpMethod": [
         "GET"
@@ -2661,6 +2670,9 @@
     },
     {
       "DownstreamPathTemplate": "/api/abp/api-definition",
+      "AddHeadersToResponse": {
+        "_AbpWrapResult": "{_AbpWrapResult}"
+      },
       "UpstreamPathTemplate": "/api/abp/messages/api-definition",
       "UpstreamHttpMethod": [
         "GET"
@@ -3300,6 +3312,9 @@
     },
     {
       "DownstreamPathTemplate": "/api/abp/api-definition",
+      "AddHeadersToResponse": {
+        "_AbpWrapResult": "{_AbpWrapResult}"
+      },
       "UpstreamPathTemplate": "/api/abp/platform/api-definition",
       "UpstreamHttpMethod": [
         "GET"
@@ -3442,78 +3457,6 @@
     {
       "DownstreamPathTemplate": "/api/platform/{everything}",
       "UpstreamPathTemplate": "/api/platform/{everything}",
-      "UpstreamHttpMethod": [
-        "GET",
-        "POST",
-        "PUT",
-        "DELETE"
-      ],
-      "DownstreamHttpMethod": null,
-      "AddHeadersToRequest": {},
-      "UpstreamHeaderTransform": {},
-      "DownstreamHeaderTransform": {},
-      "AddClaimsToRequest": {},
-      "RouteClaimsRequirement": {},
-      "AddQueriesToRequest": {},
-      "ChangeDownstreamPathTemplate": {},
-      "RequestIdKey": null,
-      "FileCacheOptions": {
-        "TtlSeconds": 0,
-        "Region": null
-      },
-      "RouteIsCaseSensitive": false,
-      "ServiceName": null,
-      "ServiceNamespace": null,
-      "DownstreamScheme": "http",
-      "QoSOptions": {
-        "ExceptionsAllowedBeforeBreaking": 10,
-        "DurationOfBreak": 1000,
-        "TimeoutValue": 10000
-      },
-      "LoadBalancerOptions": {
-        "Type": "RoundRobin",
-        "Key": null,
-        "Expiry": 0
-      },
-      "RateLimitOptions": {
-        "ClientWhitelist": [],
-        "EnableRateLimiting": true,
-        "Period": "1s",
-        "PeriodTimespan": 1.0,
-        "Limit": 100
-      },
-      "AuthenticationOptions": {
-        "AuthenticationProviderKey": null,
-        "AllowedScopes": []
-      },
-      "HttpHandlerOptions": {
-        "AllowAutoRedirect": false,
-        "UseCookieContainer": false,
-        "UseTracing": true,
-        "UseProxy": true,
-        "MaxConnectionsPerServer": 2147483647
-      },
-      "DownstreamHostAndPorts": [
-        {
-          "Host": "127.0.0.1",
-          "Port": 30025
-        }
-      ],
-      "UpstreamHost": null,
-      "Key": null,
-      "DelegatingHandlers": [],
-      "Priority": 1,
-      "Timeout": 0,
-      "DangerousAcceptAnyServerCertificateValidator": false,
-      "SecurityOptions": {
-        "IPAllowedList": [],
-        "IPBlockedList": []
-      },
-      "DownstreamHttpVersion": null
-    },
-    {
-      "DownstreamPathTemplate": "/api/files/{everything}",
-      "UpstreamPathTemplate": "/api/files/{everything}",
       "UpstreamHttpMethod": [
         "GET",
         "POST",
@@ -3933,6 +3876,9 @@
     },
     {
       "DownstreamPathTemplate": "/api/abp/api-definition",
+      "AddHeadersToResponse": {
+        "_AbpWrapResult": "{_AbpWrapResult}"
+      },
       "UpstreamPathTemplate": "/api/abp/task/api-definition",
       "UpstreamHttpMethod": [
         "GET"
@@ -4074,6 +4020,9 @@
     },
     {
       "DownstreamPathTemplate": "/api/abp/api-definition",
+      "AddHeadersToResponse": {
+        "_AbpWrapResult": "{_AbpWrapResult}"
+      },
       "UpstreamPathTemplate": "/api/abp/webhook/api-definition",
       "UpstreamHttpMethod": [
         "GET"
@@ -4228,6 +4177,9 @@
       ],
       "RouteKeysConfig": null,
       "UpstreamPathTemplate": "/api/abp/api-definition",
+      "AddHeadersToResponse": {
+        "_AbpWrapResult": "{_AbpWrapResult}"
+      },
       "UpstreamHost": null,
       "RouteIsCaseSensitive": false,
       "Aggregator": "AbpResponseMergeAggregator",

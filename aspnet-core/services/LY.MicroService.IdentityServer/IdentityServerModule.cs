@@ -1,5 +1,6 @@
 ﻿using LINGYUN.Abp.Account;
 using LINGYUN.Abp.Account.Web.IdentityServer;
+using LINGYUN.Abp.Account.Web.OAuth;
 using LINGYUN.Abp.AspNetCore.HttpOverrides;
 using LINGYUN.Abp.AspNetCore.Mvc.Wrapper;
 using LINGYUN.Abp.AuditLogging.Elasticsearch;
@@ -46,6 +47,7 @@ namespace LY.MicroService.IdentityServer;
     typeof(AbpAspNetCoreSerilogModule),
     typeof(AbpAccountApplicationModule),
     typeof(AbpAccountHttpApiModule),
+    typeof(AbpAccountWebOAuthModule),
     typeof(AbpAccountWebIdentityServerModule),
     typeof(AbpGdprApplicationModule),
     typeof(AbpGdprHttpApiModule),

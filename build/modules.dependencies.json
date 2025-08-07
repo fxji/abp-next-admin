@@ -5,7 +5,7 @@
       {
         "service": "Backend-Admin",
         "path": "/../aspnet-core/services/LY.MicroService.BackendAdmin.HttpApi.Host/Modules/",
-        "depPath": "/../aspnet-core/LocalNuget/net7.0/",
+        "depPath": "/../aspnet-core/LocalNuget/net9.0/",
         "dependencies": [
           "LINGYUN.Abp.Aliyun.SettingManagement.dll",
           "LINGYUN.Abp.Sms.Aliyun.dll",
@@ -28,6 +28,9 @@
           "LINGYUN.Abp.Tencent.QQ.dll",
           "LINGYUN.Abp.Tencent.SettingManagement.dll",
           "LINGYUN.Abp.WxPusher.SettingManagement.dll",
+          "LINGYUN.Abp.WeChat.Common",
+          "LINGYUN.Abp.WeChat.Work",
+          "LINGYUN.Abp.WeChat.Work.Common",
           "LINGYUN.Abp.PushPlus.SettingManagement.dll",
           "LINGYUN.Abp.TuiJuhe.SettingManagement.dll"
         ]
@@ -35,7 +38,7 @@
       {
         "service": "Backend-Admin",
         "path": "/../aspnet-core/services/LY.MicroService.BackendAdmin.HttpApi.Host/Modules/",
-        "depPath": "/../aspnet-core/services/LY.MicroService.IdentityServer.HttpApi.Host/bin/Debug/net7.0",
+        "depPath": "/../aspnet-core/services/LY.MicroService.IdentityServer.HttpApi.Host/bin/Debug/net9.0",
         "dependencies": [
           "LINGYUN.Abp.Account.Application.Contracts.dll",
           "Volo.Abp.Account.Application.Contracts.dll",

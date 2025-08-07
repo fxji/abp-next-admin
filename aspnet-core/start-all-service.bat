@@ -1,6 +1,6 @@
 @echo off
 cls
-set stime=8
+set stime=28
 
 start .\start-http-api-host.bat LY.MicroService.IdentityServer identityserver --run
 ping -n %stime% 127.1 >nul
@@ -15,8 +15,8 @@ ping -n %stime% 127.1 >nul
 start .\start-http-api-host.bat LY.MicroService.TaskManagement.HttpApi.Host task-management --run
 ping -n %stime% 127.1 >nul
 start .\start-http-api-host.bat LY.MicroService.WebhooksManagement.HttpApi.Host webhooks-management--run
-ping -n %stime% 127.1 >nul
-start .\start-http-api-host.bat LY.MicroService.WorkflowManagement.HttpApi.Host workflow-management --run
+@REM ping -n %stime% 127.1 >nul
+@REM start .\start-http-api-host.bat LY.MicroService.WorkflowManagement.HttpApi.Host workflow-management --run
 ping -n %stime% 127.1 >nul
 start .\start-http-api-host.bat LY.MicroService.BackendAdmin.HttpApi.Host admin --run
 ping -n %stime% 127.1 >nul
